@@ -37,7 +37,9 @@ class Player:
         self.LOCATION_COINS = 0
 
 def playerLoad(player):
-    nameInput = st.text_area("What is the name of your account? ")
+    nameInput = st.text_input("What is the name of your account? ")
+    if not nameInput:
+        return False
     filename = f"assets/user/runtime/{nameInput}.fblasave"
     
 
