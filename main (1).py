@@ -51,7 +51,7 @@ while playerLoadLoopBool == True:
 
     elif (playerLoadString.upper() == "N"):
         player.name = st.text_input("Make your username: ")
-        if not player.name: st.stop
+        if not player.name: st.stop()
         filename = f"assets/user/runtime/{player.name}.fblasave"
 
         if os.path.exists(filename):
@@ -79,7 +79,7 @@ st.write("")
 zipCodeBool = False
 while zipCodeBool == False:
     #zipcode interactable thingy
-     zipcode = st.text_input("Enter your ZIP code: ")
+    zipcode = st.text_input("Enter your ZIP code: ")
     if not zipcode: st.stop()
     st.write("Loading...")
     st.write("")
@@ -121,7 +121,7 @@ sleep(1)
 st.write("Thank you for answering truthfully!")
 sleep(1)
 lib.locationCoinAdder(player, 5)
-if data.get("results"):
+sleep(3):
 
 receivedInput1 = lib.askDecision(randomPark[0])
 
