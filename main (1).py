@@ -7,16 +7,19 @@ st.title("Local Explorer!")
 
 
 # hiya
-lib.greet()
+if not st.session_state.get("loggedIn"): lib.greet()
 st.write("")
 st.write("")
 
 #VARIABLES AND INITIALIZERS
-player = lib.Player()
+if "player" not in st.session_state:
+    st.session_state.player = lib.Player()
+    st.session_state.loggedIn = False
+player = st.session_state.player
 lib.osinit()
 parkNames = [] #stores park names
 playerLoadLoopBool = True
-while playerLoadLoopBool == True:
+while not st.session_state.loggedIn:
     playerLoadString = st.radio("you already made an account (y/n)?", ["Y", "N"])
     if (playerLoadString.upper() == "Y"):
         st.write("Welcome back!")
@@ -46,6 +49,7 @@ while playerLoadLoopBool == True:
             st.write("Loading game...")
             sleep(3)
             playerLoadLoopBool = False
+            st.session_state.loggedIn = True
         elif loaded == False:
             st.stop()
 
@@ -64,6 +68,7 @@ while playerLoadLoopBool == True:
             sleep(1)
             st.write("Loading game...")
             sleep(3)
+            st.session_state.loggedIn = True
             break
 
     else:
@@ -78,7 +83,7 @@ st.write("")
 st.write("")
 st.write("")
 
-zipCodeBool = False
+zipCodeBool = "randomPark" in st.session_state
 while zipCodeBool == False:
     #zipcode interactable thingy
     zipcode = st.text_input("Enter your ZIP code: ")
@@ -112,14 +117,18 @@ while zipCodeBool == False:
         sleep(2)
         st.stop()
     else:
-        randomPark = random.sample(parkNames, 10)
+        st.session_state.randomPark = randomPark
         zipCodeBool = True;
 
+randomPark = st.session_state.randomPark
 st.write("Done!")
 sleep(1)
             
 
 #new code goes here after snippet
+if "baseCoins" not in st.session_state:
+    st.session_state.baseCoins = player.LOCATION_COINS
+player.LOCATION_COINS = st.session_state.baseCoins
 st.write("Thank you for answering truthfully!")
 sleep(1)
 lib.locationCoinAdder(player, 5)
