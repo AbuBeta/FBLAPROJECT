@@ -59,6 +59,7 @@ while playerLoadLoopBool == True:
             st.stop()
         else:
             st.write("Okay, you'll start fresh then!")
+            lib.playerSave(player)
             sleep(1)
             st.write("Loading game...")
             sleep(3)
