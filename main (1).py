@@ -54,12 +54,13 @@ while playerLoadLoopBool == True:
         if not player.name: st.stop()
         filename = f"assets/user/runtime/{player.name}.fblasave"
 
-        if os.path.exists(filename):
+        if os.path.exists(filename) and st.session_state.get("newName") != player.name:
             st.write("Sorry, that username is already taken. Try another one!")
             st.stop()
         else:
             st.write("Okay, you'll start fresh then!")
             lib.playerSave(player)
+            st.session_state.newName = player.name
             sleep(1)
             st.write("Loading game...")
             sleep(3)
