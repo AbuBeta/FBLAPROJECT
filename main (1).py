@@ -122,7 +122,7 @@ sleep(1)
 st.write("Thank you for answering truthfully!")
 sleep(1)
 lib.locationCoinAdder(player, 5)
-sleep(3):
+sleep(3)
 
 receivedInput1 = lib.askDecision(randomPark[0])
 
