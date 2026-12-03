@@ -117,6 +117,7 @@ while zipCodeBool == False:
         sleep(2)
         st.stop()
     else:
+        randomPark = random.sample(parkNames, 10)
         st.session_state.randomPark = randomPark
         zipCodeBool = True;
 
