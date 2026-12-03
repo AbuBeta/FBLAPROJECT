@@ -121,7 +121,7 @@ def getLocation(zipcode, api_key): #source 2
     response = requests.get(url, params=stuff)
     data = response.json()
 
-    if data["results"]:
+    if data.get("results"):
         latitude = data["results"][0]["lat"]
         longitude = data["results"][0]["lon"]
 
