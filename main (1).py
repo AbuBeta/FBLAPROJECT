@@ -47,14 +47,16 @@ while playerLoadLoopBool == True:
             sleep(3)
             playerLoadLoopBool = False
         elif loaded == False:
-            playerLoadLoopBool = True
+            st.stop()
 
     elif (playerLoadString.upper() == "N"):
-        player.name = str(st.button("Make your username: "))
+        player.name = st.text_input("Make your username: ")
+        if not player.name: st.stop
         filename = f"assets/user/runtime/{player.name}.fblasave"
 
         if os.path.exists(filename):
             st.write("Sorry, that username is already taken. Try another one!")
+            st.stop()
         else:
             st.write("Okay, you'll start fresh then!")
             sleep(1)
@@ -77,9 +79,9 @@ st.write("")
 zipCodeBool = False
 while zipCodeBool == False:
     #zipcode interactable thingy
- zipcode = st.text_input("Enter your ZIP code: ")
-        if not zipcode: st.stop()
-st.write("Loading...")
+     zipcode = st.text_input("Enter your ZIP code: ")
+    if not zipcode: st.stop()
+    st.write("Loading...")
     st.write("")
 
     #source 1
@@ -98,6 +100,7 @@ st.write("Loading...")
 
     else:
         st.write("The ZIP code you entered is invalid.")
+        st.stop()
 
 
     if len(parkNames) < 10:
@@ -105,6 +108,7 @@ st.write("Loading...")
         sleep(1)
         st.write("Try again later.")
         sleep(2)
+        st.stop()
     else:
         randomPark = random.sample(parkNames, 10)
         zipCodeBool = True;
@@ -117,7 +121,7 @@ sleep(1)
 st.write("Thank you for answering truthfully!")
 sleep(1)
 lib.locationCoinAdder(player, 5)
-sleep(3)
+if data.get("results"):
 
 receivedInput1 = lib.askDecision(randomPark[0])
 
