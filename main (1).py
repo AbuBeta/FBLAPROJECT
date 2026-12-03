@@ -78,7 +78,7 @@ zipCodeBool = False
 while zipCodeBool == False:
     #zipcode interactable thingy
  zipcode = st.text_input("Enter your ZIP code: ")
-    st.write("Loading...")
+st.write("Loading...")
     st.write("")
 
     #source 1
