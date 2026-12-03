@@ -13,8 +13,8 @@ def osinit():
     os.makedirs("assets/user/runtime", exist_ok=True)
 
 #geoapify stuff
-api_key = "34ea44cc4acf4e3994c46db413597406" #HEY! dont steal this please.
-api_url = "https://api.geoapify.com/v2/places" #geopapify api link
+api_key = "319b4a0d330e41a4bb91ce1e01c60798" #HEY! dont steal this please.
+api_url = "https://api.geoapify.com/v1/geocode/search?text=38%20Upper%20Montagu%20Street%2C%20Westminster%20W1H%201LJ%2C%20United%20Kingdom&apiKey=319b4a0d330e41a4bb91ce1e01c60798" #geopapify api link
 
 def get_places(latitude, longitude):
     parameters = {
