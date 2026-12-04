@@ -141,6 +141,6 @@ def askDecision(choice1):
     sleep(2)
 
     st.write(f"Have you ever been to {choice1} (y/n)?")
-  returnInput = st.radio(">> ", ["Y", "N"], key=choice1, index=None)
+    returnInput = st.radio(">> ", ["Y", "N"], key=choice1, index=None)
 
     return returnInput
