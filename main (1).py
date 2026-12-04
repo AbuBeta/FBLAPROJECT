@@ -102,7 +102,7 @@ while zipCodeBool == False:
         for place in places.get("features", []):
             name = place["properties"].get("name")
 
-            if name:
+            if name and name not in parkNames:
                 parkNames.append(name)
 
     else:
