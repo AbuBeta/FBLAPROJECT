@@ -1,4 +1,4 @@
-from time import sleep
+def sleep(seconds): pass
 import requests
 import os
 import streamlit as st
