@@ -20,7 +20,8 @@ lib.osinit()
 parkNames = [] #stores park names
 playerLoadLoopBool = True
 while not st.session_state.loggedIn:
-    playerLoadString = st.radio("you already made an account (y/n)?", ["Y", "N"])
+    playerLoadString = st.radio("you already made an account (y/n)?", ["Y", "N"], index=None)
+    if playerLoadString is None: st.stop()
     if (playerLoadString.upper() == "Y"):
         st.write("Welcome back!")
         sleep(1)
@@ -135,6 +136,8 @@ lib.locationCoinAdder(player, 5)
 sleep(3)
 
 receivedInput1 = lib.askDecision(randomPark[0])
+receivedInput1 = lib.askDecision(randomPark[0])
+if receivedInput1 is None: st.stop()
 
 if receivedInput1.upper() == "Y":
     st.write("That's Great!")
@@ -147,6 +150,8 @@ elif receivedInput1.upper() == "N":
     sleep(2)
 
 receivedInput2 = lib.askDecision(randomPark[1])
+receivedInput1 = lib.askDecision(randomPark[0])
+if receivedInput1 is None: st.stop()
 
 if receivedInput2.upper() == "Y":
     st.write("That's Great!")
@@ -159,6 +164,8 @@ elif receivedInput2.upper() == "N":
     sleep(2)
 
 receivedInput3 = lib.askDecision(randomPark[2])
+receivedInput1 = lib.askDecision(randomPark[0])
+if receivedInput1 is None: st.stop()
     
 if receivedInput3.upper() == "Y":
     st.write("That's Great!")
@@ -171,6 +178,8 @@ elif receivedInput3.upper() == "N":
     sleep(2)
 
 receivedInput4 = lib.askDecision(randomPark[3])
+receivedInput1 = lib.askDecision(randomPark[0])
+if receivedInput1 is None: st.stop()
         
 if receivedInput4.upper() == "Y":
     st.write("That's Great!")
@@ -183,6 +192,8 @@ elif receivedInput4.upper() == "N":
     sleep(2)
 
 receivedInput5 = lib.askDecision(randomPark[4])
+receivedInput1 = lib.askDecision(randomPark[0])
+if receivedInput1 is None: st.stop()
             
 if receivedInput5.upper() == "Y":
     st.write("That's Great!")
