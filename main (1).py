@@ -135,8 +135,7 @@ sleep(1)
 lib.locationCoinAdder(player, 5)
 sleep(3)
 
-receivedInput1 = lib.askDecision(randomPark[0])
-receivedInput1 = lib.askDecision(randomPark[0])
+receivedInput1 = lib.askDecision(randomPark[0], 1)
 if receivedInput1 is None: st.stop()
 
 if receivedInput1.upper() == "Y":
@@ -149,9 +148,8 @@ elif receivedInput1.upper() == "N":
     st.write(f"Take it as a reccomendation! Next time you're bored, you could visit {randomPark[0]}.")
     sleep(2)
 
-receivedInput2 = lib.askDecision(randomPark[1])
-receivedInput2 = lib.askDecision(randomPark[0])
-if receivedInput1 is None: st.stop()
+receivedInput2 = lib.askDecision(randomPark[1], 2)
+if receivedInput2 is None: st.stop()
 
 if receivedInput2.upper() == "Y":
     st.write("That's Great!")
@@ -163,9 +161,8 @@ elif receivedInput2.upper() == "N":
     st.write(f"Take it as a reccomendation! Next time you're bored, you could visit {randomPark[1]}.")
     sleep(2)
 
-receivedInput3 = lib.askDecision(randomPark[2])
-receivedInput3 = lib.askDecision(randomPark[0])
-if receivedInput1 is None: st.stop()
+receivedInput3 = lib.askDecision(randomPark[2], 3)
+if receivedInput3 is None: st.stop()
     
 if receivedInput3.upper() == "Y":
     st.write("That's Great!")
@@ -177,9 +174,8 @@ elif receivedInput3.upper() == "N":
     st.write(f"Take it as a reccomendation! Next time you're bored, you could visit {randomPark[2]}.")
     sleep(2)
 
-receivedInput4 = lib.askDecision(randomPark[3])
-receivedInput4 = lib.askDecision(randomPark[0])
-if receivedInput1 is None: st.stop()
+receivedInput4 = lib.askDecision(randomPark[3], 4)
+if receivedInput4 is None: st.stop()
         
 if receivedInput4.upper() == "Y":
     st.write("That's Great!")
@@ -191,9 +187,8 @@ elif receivedInput4.upper() == "N":
     st.write(f"Take it as a reccomendation! Next time you're bored, you could visit {randomPark[3]}.")
     sleep(2)
 
-receivedInput5 = lib.askDecision(randomPark[4])
-receivedInput5 = lib.askDecision(randomPark[0])
-if receivedInput1 is None: st.stop()
+receivedInput5 = lib.askDecision(randomPark[4], 5)
+if receivedInput5 is None: st.stop()
             
 if receivedInput5.upper() == "Y":
     st.write("That's Great!")
