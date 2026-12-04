@@ -99,7 +99,7 @@ while zipCodeBool == False:
 
         places = lib.get_places(latitude, longitude)
 
-        for place in places["features"]:
+for place in places.get("features", []):
             name = place["properties"].get("name")
 
             if name:
