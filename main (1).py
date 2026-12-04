@@ -1,5 +1,5 @@
 import lib
-from time import sleep
+def sleep(seconds): pass
 import random #im feeling random today
 import os
 import streamlit as st
