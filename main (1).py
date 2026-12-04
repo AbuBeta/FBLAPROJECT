@@ -150,7 +150,7 @@ elif receivedInput1.upper() == "N":
     sleep(2)
 
 receivedInput2 = lib.askDecision(randomPark[1])
-receivedInput1 = lib.askDecision(randomPark[0])
+receivedInput2 = lib.askDecision(randomPark[0])
 if receivedInput1 is None: st.stop()
 
 if receivedInput2.upper() == "Y":
@@ -164,7 +164,7 @@ elif receivedInput2.upper() == "N":
     sleep(2)
 
 receivedInput3 = lib.askDecision(randomPark[2])
-receivedInput1 = lib.askDecision(randomPark[0])
+receivedInput3 = lib.askDecision(randomPark[0])
 if receivedInput1 is None: st.stop()
     
 if receivedInput3.upper() == "Y":
@@ -178,7 +178,7 @@ elif receivedInput3.upper() == "N":
     sleep(2)
 
 receivedInput4 = lib.askDecision(randomPark[3])
-receivedInput1 = lib.askDecision(randomPark[0])
+receivedInput4 = lib.askDecision(randomPark[0])
 if receivedInput1 is None: st.stop()
         
 if receivedInput4.upper() == "Y":
@@ -192,7 +192,7 @@ elif receivedInput4.upper() == "N":
     sleep(2)
 
 receivedInput5 = lib.askDecision(randomPark[4])
-receivedInput1 = lib.askDecision(randomPark[0])
+receivedInput5 = lib.askDecision(randomPark[0])
 if receivedInput1 is None: st.stop()
             
 if receivedInput5.upper() == "Y":
