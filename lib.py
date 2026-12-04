@@ -132,7 +132,7 @@ def getLocation(zipcode, api_key): #source 2
     return None
 
 #Q/A part
-def askDecision(choice1):
+def askDecision(choice1, num):
     st.write("") #newline
     
     st.write("Back to you, now.")
@@ -141,6 +141,6 @@ def askDecision(choice1):
     sleep(2)
 
     st.write(f"Have you ever been to {choice1} (y/n)?")
-    returnInput = st.radio(">> ", ["Y", "N"], key=choice1, index=None)
+    returnInput = st.radio(">> ", ["Y", "N"], key=f"question{num}", index=None)
 
     return returnInput
