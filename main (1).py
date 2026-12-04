@@ -20,7 +20,7 @@ lib.osinit()
 parkNames = [] #stores park names
 playerLoadLoopBool = True
 while not st.session_state.loggedIn:
-    playerLoadString = st.radio("you already made an account (y/n)?", ["Y", "N"], index=None)
+    playerLoadString = st.radio("Have you already made an account (y/n)?", ["Y", "N"], index=None)
     if playerLoadString is None: st.stop()
     if (playerLoadString.upper() == "Y"):
         st.write("Welcome back!")
